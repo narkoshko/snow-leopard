@@ -20,7 +20,7 @@ main { position:relative; min-height:0 }
 .slide { position:absolute; inset:0; overflow:auto; animation:enter .48s ease both }
 .cover { display:flex; align-items:center; padding:calc(var(--head) + 40px) var(--pad) 70px; isolation:isolate }
 .cover-photo,.shade,.snow { position:absolute; inset:0; z-index:-1; pointer-events:none }
-.cover-photo { background:#293b48 url("assets/images/hero.jpg") center 44% / cover no-repeat; animation:zoom 9s ease-out both }
+.cover-photo { background:#293b48 url("./hero.jpg") center 44% / cover no-repeat; animation:zoom 9s ease-out both }
 .shade { background:linear-gradient(90deg,#07121eee 0%,#081520bd 23%,#09142154 48%,transparent 76%),linear-gradient(0deg,#07121eb8,transparent 34%) }
 .cover-copy { margin-left:1.7vw; animation:rise .65s ease-out both }
 .eyebrow { display:flex; align-items:center; gap:13px; text-transform:uppercase; font-size:.77rem; font-weight:700; letter-spacing:.19em; color:var(--ice) }
@@ -102,7 +102,7 @@ footer { position:relative; background:#0b1420; gap:16px }
 @media(prefers-reduced-motion:reduce) { *,*::after { animation:none!important; transition:none!important; scroll-behavior:auto!important } }
 .landscape { position:absolute; inset:0; z-index:-1; overflow:hidden; background:#253645 }
 .cover-photo { left:8%; z-index:0 }
-.reading { background:linear-gradient(100deg,#0b1420f5,#0b1420eb 60%,#0b1420c9),url("assets/images/mountain.jpg") center / cover }
+.reading { background:linear-gradient(100deg,#0b1420f5,#0b1420eb 60%,#0b1420c9),url("./mountain.jpg") center / cover }
 @media(max-width:760px) { .cover-photo { left:0 } }
 @media(max-width:540px) and (min-height:600px) {
  .cover { align-items:flex-end; padding-bottom:66px }
